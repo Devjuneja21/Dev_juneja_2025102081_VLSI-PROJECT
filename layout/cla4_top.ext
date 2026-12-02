@@ -1,0 +1,453 @@
+timestamp 1612113721
+version 8.3
+tech scmos
+style TSMC0.18um(tsmc18)from:t11b
+scale 1000 1 9
+resistclasses 6700 7500 929000 929000 1 7700 7700 80 80 80 70 70 40
+use dff_unit rc 1 0 2506 0 1 0
+use dff_unit rb3 1 0 2194 0 1 0
+use dff_unit rb2 1 0 1882 0 1 0
+use dff_unit rb1 1 0 1570 0 1 0
+use dff_unit rb0 1 0 1258 0 1 0
+use dff_unit ra3 1 0 946 0 1 0
+use dff_unit ra2 1 0 634 0 1 0
+use dff_unit ra1 1 0 322 0 1 0
+use dff_unit ra0 1 0 10 0 1 0
+use cla4_unit cla 1 0 2808 0 1 0
+use dff_unit rs0 1 0 5781 0 1 0
+use dff_unit rs1 1 0 6093 0 1 0
+use dff_unit rs2 1 0 6405 0 1 0
+use dff_unit rs3 1 0 6717 0 1 0
+use dff_unit rco 1 0 7029 0 1 0
+node "clk" 253 29858.4 10 21 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 6874 4592 21562 14390 0 0 0 0 0 0
+node "gnd" 147 23943.2 0 -25 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 29300 14658 0 0 0 0 0 0 0 0 0 0
+node "cout" 5 2044.68 7315 -4 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 25 20 566 378 25 20 0 0 0 0 0 0
+node "cw" 60 4333.46 7053 -1 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 25 20 768 516 6041 4028 0 0 0 0 0 0
+node "s3" 3 1336.07 7003 -4 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 25 20 371 248 25 20 0 0 0 0 0 0
+node "sw3" 36 4653.5 6741 -1 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 25 20 1065 714 3041 2028 0 0 0 0 0 0
+node "s2" 3 1336.07 6691 -4 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 25 20 371 248 25 20 0 0 0 0 0 0
+node "sw2" 32 4346.03 6429 -1 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 25 20 1011 678 2621 1748 0 0 0 0 0 0
+node "s1" 3 1336.07 6379 -4 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 25 20 371 248 25 20 0 0 0 0 0 0
+node "sw1" 28 4038.56 6117 -1 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 25 20 957 642 2201 1468 0 0 0 0 0 0
+node "s0" 3 1336.07 6067 -4 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 25 20 371 248 25 20 0 0 0 0 0 0
+node "sw0" 23 3436.74 5805 -1 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 25 20 822 552 1781 1188 0 0 0 0 0 0
+node "cin" 36 4218.97 2792 -4 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 25 20 939 630 3131 2088 0 0 0 0 0 0
+node "cin_in" 4 1761.23 2530 -1 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 25 20 488 326 25 20 0 0 0 0 0 0
+node "b3" 31 4078.94 2480 -4 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 25 20 939 630 2600 1734 0 0 0 0 0 0
+node "b3_in" 6 2404.43 2218 -1 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 25 20 665 444 25 20 0 0 0 0 0 0
+node "b2" 35 4085.07 2168 -4 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 25 20 912 612 3020 2014 0 0 0 0 0 0
+node "b2_in" 6 2306.32 1906 -1 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 25 20 638 426 25 20 0 0 0 0 0 0
+node "b1" 38 4091.19 1856 -4 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 25 20 885 594 3440 2294 0 0 0 0 0 0
+node "b1_in" 5 2208.2 1594 -1 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 25 20 611 408 25 20 0 0 0 0 0 0
+node "b0" 42 4097.31 1544 -4 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 25 20 858 576 3860 2574 0 0 0 0 0 0
+node "b0_in" 5 2110.09 1282 -1 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 25 20 584 390 25 20 0 0 0 0 0 0
+node "a3" 62 3877.04 1232 -4 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 25 20 612 412 6404 4270 0 0 0 0 0 0
+node "a3_in" 5 2110.09 970 -1 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 25 20 584 390 25 20 0 0 0 0 0 0
+node "a2" 66 3983.61 920 -4 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 25 20 612 412 6824 4550 0 0 0 0 0 0
+node "a2_in" 5 2110.09 658 -1 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 25 20 584 390 25 20 0 0 0 0 0 0
+node "a1" 70 4090.18 608 -4 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 25 20 612 412 7244 4830 0 0 0 0 0 0
+node "a1_in" 5 2110.09 346 -1 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 25 20 584 390 25 20 0 0 0 0 0 0
+node "a0" 73 4196.75 296 -4 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 25 20 612 412 7664 5110 0 0 0 0 0 0
+node "a0_in" 3 1368.77 34 -1 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 25 20 380 254 25 20 0 0 0 0 0 0
+node "vdd" 160 26184.8 0 85 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 32044 16030 0 0 0 0 0 0 0 0 0 0
+cap "a3" "gnd" 74.1564
+cap "cin_in" "a3" 64.1502
+cap "a0" "gnd" 74.1564
+cap "b2" "b3" 1151.71
+cap "a0" "cin_in" 54.6102
+cap "sw2" "clk" 109.22
+cap "b3_in" "clk" 54.6102
+cap "a2" "gnd" 74.1564
+cap "a3_in" "vdd" 74.1564
+cap "cin_in" "a2" 54.6102
+cap "cin" "b0" 54.6102
+cap "cin_in" "gnd" 74.1564
+cap "s3" "gnd" 74.1564
+cap "a2_in" "vdd" 74.1564
+cap "b2" "b1" 1374.31
+cap "cout" "vdd" 74.1564
+cap "a1_in" "vdd" 74.1564
+cap "sw3" "cw" 109.22
+cap "cin" "clk" 109.22
+cap "clk" "sw3" 109.22
+cap "b0" "clk" 2153.96
+cap "clk" "cw" 3217.12
+cap "sw0" "sw1" 717.64
+cap "b1" "b3" 54.6102
+cap "b2" "vdd" 74.1564
+cap "b2" "b3_in" 64.1502
+cap "s0" "gnd" 74.1564
+cap "sw0" "vdd" 74.1564
+cap "vdd" "b3" 74.1564
+cap "clk" "a3_in" 64.1502
+cap "sw0" "sw2" 54.6102
+cap "cin" "b2" 54.6102
+cap "a2_in" "clk" 64.1502
+cap "b1" "b2_in" 64.1502
+cap "a1_in" "clk" 64.1502
+cap "a1" "a3" 54.6102
+cap "a1" "a0" 3613.03
+cap "sw1" "vdd" 74.1564
+cap "b2" "b0" 54.6102
+cap "b1" "vdd" 74.1564
+cap "sw1" "sw2" 940.24
+cap "a1" "a2" 3390.43
+cap "b1" "b3_in" 54.6102
+cap "b1_in" "vdd" 74.1564
+cap "b0_in" "vdd" 74.1564
+cap "cin" "b3" 929.11
+cap "b2" "clk" 109.22
+cap "b2_in" "vdd" 74.1564
+cap "a1" "gnd" 74.1564
+cap "a1" "cin_in" 54.6102
+cap "sw0" "sw3" 54.6102
+cap "b0" "b3" 54.6102
+cap "sw0" "cw" 1045.73
+cap "s2" "gnd" 74.1564
+cap "sw2" "vdd" 74.1564
+cap "cin" "b1" 54.6102
+cap "b3_in" "vdd" 74.1564
+cap "sw0" "clk" 109.22
+cap "clk" "b3" 109.22
+cap "sw1" "sw3" 54.6102
+cap "sw1" "cw" 109.22
+cap "b1" "b0" 1596.91
+cap "gnd" "a0_in" 74.1564
+cap "b1_in" "b0" 64.1502
+cap "cin" "vdd" 74.1564
+cap "sw1" "clk" 109.22
+cap "b1" "clk" 109.22
+cap "b0" "b2_in" 54.6102
+cap "a0" "a3" 54.6102
+cap "sw3" "vdd" 74.1564
+cap "b1_in" "clk" 54.6102
+cap "clk" "b0_in" 64.1502
+cap "b0" "vdd" 74.1564
+cap "cw" "vdd" 74.1564
+cap "sw2" "sw3" 1162.84
+cap "clk" "b2_in" 54.6102
+cap "s1" "gnd" 74.1564
+cap "sw2" "cw" 109.22
+cap "a3" "a2" 3167.83
+cap "b0" "b3_in" 54.6102
+cap "a0" "a2" 54.6102
+cap "clk" "vdd" 1038.19
+subcap "clk" -29495.4
+subcap "gnd" -23518.7
+subcap "a0_in" -1076.94
+cap "ra0/clk" "ra0/vdd" 199.211
+cap "ra0/TG1/y" "ra0/vdd" 1.13687e-13
+cap "ra0/d" "ra0/TG1/y" 2.61
+cap "ra0/d" "ra0/INVcb/out" 37.3077
+cap "ra0/d" "ra0/vdd" 38.4897
+cap "ra0/d" "ra0/gnd" -1.42109e-14
+subcap "a0" -3873.26
+cap "ra0/q" "ra0/INV3/gnd" 47.5128
+cap "ra0/INV3/vdd" "ra0/q" 24.888
+subcap "a1_in" -1934.95
+subcap "a0" -4093.69
+cap "ra1/vdd" "ra1/clk" 199.211
+cap "ra1/TG1/y" "ra1/vdd" 1.13687e-13
+cap "ra1/d" "ra1/INVcb/out" 2.0619
+cap "ra1/d" "ra1/TG1/y" 30.102
+cap "ra1/d" "ra1/clk" 34.1496
+cap "ra0/INV5/vdd" "ra0/q" 6.222
+cap "ra1/d" "ra1/vdd" 281.533
+cap "ra1/gnd" "ra0/q" -30.24
+subcap "a1" -4117.5
+subcap "a2_in" -1934.95
+subcap "a1" -3749.35
+cap "ra2/clk" "ra2/d" 34.1496
+cap "ra2/d" "ra2/INVcb/out" 2.0619
+cap "ra2/gnd" "ra1/q" 47.5128
+cap "ra2/TG1/y" "ra2/d" 30.102
+cap "ra1/INV5/vdd" "ra1/q" 31.11
+cap "ra2/vdd" "ra2/clk" 199.211
+cap "ra2/vdd" "ra2/d" 281.533
+subcap "a3_in" -1934.95
+subcap "a2" -3642.77
+cap "ra3/vdd" "ra3/clk" 199.211
+cap "ra3/INVcb/out" "ra3/d" 2.0619
+cap "ra2/q" "ra2/INV5/vdd" 31.11
+cap "ra3/TG1/y" "ra3/d" 30.102
+cap "ra3/clk" "ra3/d" 34.1496
+cap "ra3/vdd" "ra3/d" 281.533
+cap "ra2/q" "ra3/gnd" 47.5128
+subcap "b0_in" -1934.95
+subcap "a3" -3536.2
+cap "ra3/q" "rb0/gnd" 47.5128
+cap "rb0/clk" "rb0/vdd" 199.211
+cap "ra3/q" "ra3/INV5/vdd" 31.11
+cap "rb0/TG1/y" "rb0/d" 30.102
+cap "rb0/clk" "rb0/d" 34.1496
+cap "rb0/vdd" "rb0/d" 281.533
+cap "rb0/INVcb/out" "rb0/d" 2.0619
+subcap "b1_in" -2033.06
+subcap "b0" -3880.7
+cap "rb1/INVcb/out" "rb1/d" 2.0619
+cap "rb1/TG1/y" "rb1/d" 15.051
+cap "rb0/TG4/vdd" "rb0/q" 429.618
+cap "rb1/d" "rb1/clk" 34.1496
+cap "rb1/vdd" "rb1/clk" 199.211
+cap "rb1/vdd" "rb1/d" 281.533
+subcap "b1_in" -2235.81
+cap "rb1/TG1/y" "rb1/d" 15.051
+subcap "b2_in" -2453.03
+subcap "b1" -3874.57
+cap "rb1/INV4/vdd" "rb1/q" 429.618
+cap "rb2/clk" "rb2/vdd" 199.211
+cap "rb2/d" "rb2/INVcb/out" 0.490929
+subcap "b2_in" -2131.18
+cap "rb2/TG1/y" "rb2/d" 30.102
+cap "rb2/TG1/y" "rb2/INVcb/vdd" 1.13687e-13
+cap "rb2/d" "rb2/INVcb/out" 2.0619
+cap "rb2/d" "rb2/TG1/cp" 34.1496
+cap "rb2/d" "rb2/INVcb/vdd" 281.533
+subcap "b2" -3868.45
+cap "rb3/clk" "rb3/vdd" 193.376
+cap "rb2/q" "rb2/INV4/vdd" 429.618
+cap "rb3/clk" "rb3/INVcb/vdd" 5.8356
+subcap "b3_in" -2229.29
+cap "rb3/clk" "rb3/d" 34.1496
+cap "rb3/d" "rb3/TG1/y" 30.102
+cap "rb3/INVcb/vdd" "rb3/clk" 2.079
+cap "rb3/INVcb/vdd" "rb3/TG1/y" 1.13687e-13
+cap "rb3/d" "rb3/INVcb/out" 2.0619
+cap "rb3/clk" "rb3/INVcb/in" 2.088
+cap "rb3/INVcb/vdd" "rb3/d" 281.533
+subcap "b3" -3862.33
+cap "rb3/q" "rb3/INV4/vdd" 429.618
+subcap "cin_in" -1469.4
+cap "rc/TG1/y" "rc/vdd" 1.13687e-13
+cap "rc/d" "rc/vdd" 38.4897
+cap "rc/d" "rc/INVcb/out" 37.3077
+cap "rc/d" "rc/gnd" -1.42109e-14
+cap "rc/d" "rc/TG1/y" 2.61
+cap "rc/vdd" "rc/clk" 199.211
+subcap "cin" -4002.35
+cap "rc/INV3/vdd" "rc/q" 429.618
+subcap "cin" -4265.74
+cap "cla/a0" "rc/INV5/gnd" 5.68434e-14
+subcap "sw0" -3564.93
+cap "cla/s3/N4/i1" "cla/s3/N4/gnd" 2.84217e-14
+cap "rs0/INVcb/out" "rs0/d" 0.6873
+cap "rs0/vdd" "rs0/clk" 199.211
+subcap "sw0" -3261.6
+cap "rs0/d" "rs0/INVcb/vdd" 281.533
+cap "rs0/d" "rs0/TG1/y" 30.102
+cap "rs0/TG1/y" "rs0/INVcb/vdd" 1.13687e-13
+cap "rs0/d" "rs0/INVcb/out" 2.0619
+cap "rs0/TG1/cp" "rs0/d" 34.1496
+subcap "s0" -995.233
+cap "rs1/clk" "rs1/vdd" 199.211
+cap "rs0/INV4/vdd" "rs0/q" 31.11
+cap "rs0/q" "rs0/INV4/gnd" 47.5128
+subcap "sw1" -3863.42
+cap "rs1/INVcb/out" "rs1/d" 2.0619
+cap "rs1/INVcb/out" "rs1/clk" 2.079
+cap "rs1/INVcb/vdd" "rs1/d" 281.533
+cap "rs1/INVcb/vdd" "rs1/clk" 2.079
+cap "rs1/d" "rs1/clk" 34.1496
+cap "rs1/INVcb/vdd" "rs1/TG1/y" 1.13687e-13
+cap "rs1/d" "rs1/TG1/y" 30.102
+subcap "s1" -995.233
+cap "rs1/q" "rs1/INV4/gnd" 47.5128
+cap "rs1/q" "rs1/INV4/vdd" 31.11
+subcap "sw2" -4170.89
+cap "rs2/d" "rs2/clk" 34.1496
+cap "rs2/d" "rs2/TG1/y" 30.102
+cap "rs2/INVcb/out" "rs2/d" 2.0619
+cap "rs2/vdd" "rs2/clk" 199.211
+cap "rs2/vdd" "rs2/TG1/y" 1.13687e-13
+cap "rs2/d" "rs2/vdd" 281.533
+subcap "s2" -995.233
+cap "rs2/q" "rs2/INV3/gnd" 47.5128
+cap "rs2/INV3/vdd" "rs2/q" 31.11
+subcap "sw3" -4478.36
+subcap "s2" -1372.34
+cap "rs3/vdd" "rs3/d" 281.533
+cap "rs3/TG1/y" "rs3/d" 30.102
+cap "rs3/clk" "rs3/d" 34.1496
+cap "rs3/INVcb/out" "rs3/d" 2.0619
+cap "rs3/vdd" "rs3/TG1/y" 1.13687e-13
+cap "rs3/vdd" "rs3/clk" 199.211
+subcap "s3" -1331.52
+subcap "cw" -4158.32
+subcap "s3" -990.311
+cap "rco/TG1/y" "rco/d" 30.102
+cap "rs3/q" "rs3/INV5/gnd" 47.5128
+cap "rco/INVcb/out" "rco/d" 2.0619
+cap "rco/vdd" "rco/clk" 199.211
+cap "rs3/q" "rs3/INV5/vdd" 31.11
+cap "rco/vdd" "rco/d" 281.533
+cap "rco/vdd" "rco/TG1/y" 1.13687e-13
+cap "rco/clk" "rco/d" 34.1496
+subcap "cout" -1828.06
+cap "rco/q" "rco/INV5/vdd" 429.618
+subcap "vdd" -26003.2
+cap "cla/cin" "cla/cout" 54.6102
+cap "cla/s1" "cla/m1_1639_53#" 54.6102
+cap "cla/s1" "cla/m1_1309_36#" 54.6102
+cap "cla/m1_1639_53#" "cla/s2" 54.6102
+merge "rco/INV5/gnd" "rco/INV3/gnd" -23679.3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -28820 -14546 0 0 0 0 0 0 0 0 0 0
+merge "rco/INV3/gnd" "rco/INV1/gnd"
+merge "rco/INV1/gnd" "rco/gnd"
+merge "rco/gnd" "rs3/INV5/gnd"
+merge "rs3/INV5/gnd" "rs3/INV3/gnd"
+merge "rs3/INV3/gnd" "rs3/INV2/gnd"
+merge "rs3/INV2/gnd" "rs3/gnd"
+merge "rs3/gnd" "rs2/INV5/gnd"
+merge "rs2/INV5/gnd" "rs2/INV3/gnd"
+merge "rs2/INV3/gnd" "rs2/INV2/gnd"
+merge "rs2/INV2/gnd" "rs2/gnd"
+merge "rs2/gnd" "rs1/INV4/gnd"
+merge "rs1/INV4/gnd" "rs1/INV2/gnd"
+merge "rs1/INV2/gnd" "rs1/INVcb/gnd"
+merge "rs1/INVcb/gnd" "rs1/gnd"
+merge "rs1/gnd" "rs0/INV4/gnd"
+merge "rs0/INV4/gnd" "rs0/TG2/gnd"
+merge "rs0/TG2/gnd" "rs0/INVcb/gnd"
+merge "rs0/INVcb/gnd" "rs0/gnd"
+merge "rs0/gnd" "cla/s3/N4/gnd"
+merge "cla/s3/N4/gnd" "cla/s3/gnd"
+merge "cla/s3/gnd" "cla/s2/N4/gnd"
+merge "cla/s2/N4/gnd" "cla/s2/gnd"
+merge "cla/s2/gnd" "cla/s1/N4/gnd"
+merge "cla/s1/N4/gnd" "cla/s0/N4/gnd"
+merge "cla/s0/N4/gnd" "cla/s0/N3/gnd"
+merge "cla/s0/N3/gnd" "cla/c4/gnd"
+merge "cla/c4/gnd" "cla/Pi/gnd"
+merge "cla/Pi/gnd" "cla/Gsb/gnd"
+merge "cla/Gsb/gnd" "cla/Gs/gnd"
+merge "cla/Gs/gnd" "cla/t42/gnd"
+merge "cla/t42/gnd" "cla/t41/gnd"
+merge "cla/t41/gnd" "cla/c3/gnd"
+merge "cla/c3/gnd" "cla/t32/gnd"
+merge "cla/t32/gnd" "cla/t31/gnd"
+merge "cla/t31/gnd" "cla/t30/gnd"
+merge "cla/t30/gnd" "cla/t21/gnd"
+merge "cla/t21/gnd" "cla/t20/gnd"
+merge "cla/t20/gnd" "cla/gi2/gnd"
+merge "cla/gi2/gnd" "cla/gi0/gnd"
+merge "cla/gi0/gnd" "cla/g2/gnd"
+merge "cla/g2/gnd" "cla/g0/gnd"
+merge "cla/g0/gnd" "cla/p3/N4/gnd"
+merge "cla/p3/N4/gnd" "cla/p3/gnd"
+merge "cla/p3/gnd" "cla/p2/N4/gnd"
+merge "cla/p2/N4/gnd" "cla/p1/N4/gnd"
+merge "cla/p1/N4/gnd" "cla/p0/N4/gnd"
+merge "cla/p0/N4/gnd" "rc/INV5/gnd"
+merge "rc/INV5/gnd" "cla/gnd"
+merge "cla/gnd" "rc/INV3/gnd"
+merge "rc/INV3/gnd" "rc/INV2/gnd"
+merge "rc/INV2/gnd" "rb3/INV4/gnd"
+merge "rb3/INV4/gnd" "rc/gnd"
+merge "rc/gnd" "rb3/INV2/gnd"
+merge "rb3/INV2/gnd" "rb3/INVcb/gnd"
+merge "rb3/INVcb/gnd" "rb2/INV4/gnd"
+merge "rb2/INV4/gnd" "rb3/gnd"
+merge "rb3/gnd" "rb2/TG2/gnd"
+merge "rb2/TG2/gnd" "rb2/INVcb/gnd"
+merge "rb2/INVcb/gnd" "rb1/INV4/gnd"
+merge "rb1/INV4/gnd" "rb2/gnd"
+merge "rb2/gnd" "rb1/TG3/gnd"
+merge "rb1/TG3/gnd" "rb1/TG1/gnd"
+merge "rb1/TG1/gnd" "rb0/TG4/gnd"
+merge "rb0/TG4/gnd" "rb1/gnd"
+merge "rb1/gnd" "rb0/TG3/gnd"
+merge "rb0/TG3/gnd" "rb0/INV1/gnd"
+merge "rb0/INV1/gnd" "ra3/INV5/gnd"
+merge "ra3/INV5/gnd" "rb0/gnd"
+merge "rb0/gnd" "ra3/TG3/gnd"
+merge "ra3/TG3/gnd" "ra3/INV1/gnd"
+merge "ra3/INV1/gnd" "ra2/INV5/gnd"
+merge "ra2/INV5/gnd" "ra3/gnd"
+merge "ra3/gnd" "ra2/INV3/gnd"
+merge "ra2/INV3/gnd" "ra2/INV1/gnd"
+merge "ra2/INV1/gnd" "ra1/INV5/gnd"
+merge "ra1/INV5/gnd" "ra2/gnd"
+merge "ra2/gnd" "ra1/INV3/gnd"
+merge "ra1/INV3/gnd" "ra1/INV2/gnd"
+merge "ra1/INV2/gnd" "ra0/INV5/gnd"
+merge "ra0/INV5/gnd" "ra1/gnd"
+merge "ra1/gnd" "ra0/INV3/gnd"
+merge "ra0/INV3/gnd" "ra0/INV2/gnd"
+merge "ra0/INV2/gnd" "ra0/gnd"
+merge "ra0/gnd" "gnd"
+merge "cla/b0" "rb0/q" -593.566 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -20 -18 0 -18 -103 -106 0 0 0 0 0 0
+merge "rb0/q" "b0"
+merge "rb1/d" "b1_in" -553.907 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -15 -18 -8 -22 -4 -8 0 0 0 0 0 0
+merge "rb3/d" "b3_in" -436.413 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -20 -18 9 0 0 0 0 0 0 0 0 0
+merge "rc/d" "cin_in" -190.291 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -20 -18 0 0 0 0 0 0 0 0 0 0
+merge "cla/s3/N4/vdd" "cla/Pn/vdd" -9964.75 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -11910 -6190 0 0 0 0 0 0 0 0 0 0
+merge "cla/Pn/vdd" "cla/Gs/vdd"
+merge "cla/Gs/vdd" "cla/t42/vdd"
+merge "cla/t42/vdd" "cla/c3/vdd"
+merge "cla/c3/vdd" "cla/t32/vdd"
+merge "cla/t32/vdd" "cla/vdd"
+merge "cla/vdd" "rco/vdd"
+merge "rco/vdd" "rs3/vdd"
+merge "rs3/vdd" "rs2/vdd"
+merge "rs2/vdd" "rs1/vdd"
+merge "rs1/vdd" "rs0/vdd"
+merge "rs0/vdd" "rc/vdd"
+merge "rc/vdd" "rb3/vdd"
+merge "rb3/vdd" "rb2/vdd"
+merge "rb2/vdd" "rb1/vdd"
+merge "rb1/vdd" "rb0/vdd"
+merge "rb0/vdd" "ra3/vdd"
+merge "ra3/vdd" "ra2/vdd"
+merge "ra2/vdd" "ra1/vdd"
+merge "ra1/vdd" "ra0/vdd"
+merge "ra0/vdd" "vdd"
+merge "rco/clk" "rs3/clk" -4362.53 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -363 -281 -312 -272 0 0 0 0 0 0
+merge "rs3/clk" "rs2/clk"
+merge "rs2/clk" "rs1/clk"
+merge "rs1/clk" "rs0/clk"
+merge "rs0/clk" "rc/clk"
+merge "rc/clk" "rb3/clk"
+merge "rb3/clk" "rb2/clk"
+merge "rb2/clk" "rb1/clk"
+merge "rb1/clk" "rb0/clk"
+merge "rb0/clk" "ra3/clk"
+merge "ra3/clk" "ra2/clk"
+merge "ra2/clk" "ra1/clk"
+merge "ra1/clk" "ra0/clk"
+merge "ra0/clk" "clk"
+merge "ra3/q" "cla/a3" -176.537 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -20 -18 0 -6 0 0 0 0 0 0 0 0
+merge "cla/a3" "a3"
+merge "rco/q" "cout" -463.585 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -20 -18 9 0 0 0 0 0 0 0 0 0
+merge "ra1/q" "cla/a1" -157.745 0 0 0 0 0 0 0 0 0 0 0 0 0 0 20 -18 40 -6 0 0 0 0 0 0 0 0
+merge "cla/a1" "a1"
+merge "rs3/q" "s3" -154.633 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -52 -18 0 0 0 0 0 0 0 0 0 0
+merge "rs0/q" "s0" -144.524 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -20 -18 0 0 0 0 0 0 0 0 0 0
+merge "rs1/q" "s1" -144.524 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -20 -18 0 0 0 0 0 0 0 0 0 0
+merge "rs2/q" "s2" -144.524 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -20 -18 0 0 0 0 0 0 0 0 0 0
+merge "ra2/d" "a2_in" -436.413 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -20 -18 9 0 0 0 0 0 0 0 0 0
+merge "cla/cin" "rc/q" -962.67 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -52 -18 250 -109 0 0 0 0 0 0 0 0
+merge "rc/q" "cin"
+merge "ra0/d" "a0_in" -190.291 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -20 -18 0 0 0 0 0 0 0 0 0 0
+merge "cla/b1" "rb1/q" -495.598 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -20 -18 9 -6 0 0 0 0 0 0 0 0
+merge "rb1/q" "b1"
+merge "cla/a0" "ra0/q" -177.635 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -40 -18 0 -6 0 0 0 0 0 0 0 0
+merge "ra0/q" "a0"
+merge "ra1/d" "a1_in" -436.413 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -20 -18 9 0 0 0 0 0 0 0 0 0
+merge "cla/s2" "rs2/d" -468.426 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -20 -18 9 -6 0 0 0 0 0 0 0 0
+merge "rs2/d" "sw2"
+merge "cla/b2" "rb2/q" -495.598 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -20 -18 9 -6 0 0 0 0 0 0 0 0
+merge "rb2/q" "b2"
+merge "rb2/d" "b2_in" -428.588 0 0 0 0 0 0 0 0 0 0 0 0 0 0 15 -18 -12 0 0 0 0 0 0 0 0 0
+merge "cla/b3" "rb3/q" -495.598 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -20 -18 9 -6 0 0 0 0 0 0 0 0
+merge "rb3/q" "b3"
+merge "ra2/q" "cla/a2" -176.537 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -20 -18 0 -6 0 0 0 0 0 0 0 0
+merge "cla/a2" "a2"
+merge "cla/s0" "rs0/d" -366.609 0 0 0 0 0 0 0 0 0 0 0 0 0 0 10 -18 609 -6 0 0 0 0 0 0 0 0
+merge "rs0/d" "sw0"
+merge "cla/s1" "rs1/d" -468.426 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -20 -18 9 -6 0 0 0 0 0 0 0 0
+merge "rs1/d" "sw1"
+merge "cla/s3" "rs3/d" -468.426 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -20 -18 9 -6 0 0 0 0 0 0 0 0
+merge "rs3/d" "sw3"
+merge "cla/cout" "rco/d" -905.122 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -20 -18 -103 -85 -18 -30 0 0 0 0 0 0
+merge "rco/d" "cw"
+merge "rb0/d" "b0_in" -436.413 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -20 -18 9 0 0 0 0 0 0 0 0 0
+merge "ra3/d" "a3_in" -436.413 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -20 -18 9 0 0 0 0 0 0 0 0 0

@@ -1,0 +1,105 @@
+magic
+tech scmos
+timestamp 1612113721
+use inv_unit INVcb
+timestamp 1612113721
+transform 1 0 0 0 1 0
+box -10 -25 24 36
+use tg_unit TG1
+timestamp 1612113721
+transform 1 0 26 0 1 0
+box -10 -25 22 36
+use inv_unit INV1
+timestamp 1612113721
+transform 1 0 52 0 1 0
+box -10 -25 24 36
+use inv_unit INV2
+timestamp 1612113721
+transform 1 0 82 0 1 0
+box -10 -25 24 36
+use tg_unit TG2
+timestamp 1612113721
+transform 1 0 116 0 1 0
+box -10 -25 22 36
+use tg_unit TG3
+timestamp 1612113721
+transform 1 0 152 0 1 0
+box -10 -25 22 36
+use inv_unit INV3
+timestamp 1612113721
+transform 1 0 178 0 1 0
+box -10 -25 24 36
+use inv_unit INV4
+timestamp 1612113721
+transform 1 0 208 0 1 0
+box -10 -25 24 36
+use tg_unit TG4
+timestamp 1612113721
+transform 1 0 242 0 1 0
+box -10 -25 22 36
+use inv_unit INV5
+timestamp 1612113721
+transform 1 0 272 0 1 0
+box -10 -25 24 36
+<< nwell >>
+rect -8 1 296 36
+<< metal1 >>
+rect -8 32 296 36
+rect -8 -25 296 -21
+rect 37 -4 42 0
+rect 163 -4 168 0
+rect 93 3 115 6
+rect 219 3 241 6
+rect 25 -1 29 3
+rect 286 -4 290 0
+<< metal2 >>
+rect 34 3 37 19
+rect 124 3 127 19
+rect 34 16 127 19
+rect 160 3 163 19
+rect 250 3 253 19
+rect 160 16 253 19
+rect 74 -19 77 0
+rect 152 -19 155 -2
+rect 74 -19 155 -16
+rect 242 -19 245 -2
+rect 264 -19 267 -1
+rect 242 -19 267 -16
+<< metal3 >>
+rect -9 -5 -6 25
+rect 43 7 46 25
+rect 107 -11 110 25
+rect 143 -11 146 25
+rect 259 7 262 25
+rect -9 22 262 25
+rect 11 -18 14 1
+rect 133 -18 136 12
+rect 169 -18 172 12
+rect 233 -18 236 -6
+rect 11 -18 236 -15
+<< m2contact >>
+rect 33 3 38 8
+rect 123 3 128 8
+rect 159 3 164 8
+rect 249 3 254 8
+rect 73 -5 78 0
+rect 151 -7 156 -2
+rect 241 -7 246 -2
+rect 263 -6 268 -1
+<< m123contact >>
+rect -10 -5 -5 0
+rect 42 7 47 12
+rect 106 -11 111 -6
+rect 142 -11 147 -6
+rect 258 7 263 12
+rect 10 -4 15 1
+rect 132 7 137 12
+rect 168 7 173 12
+rect 232 -11 237 -6
+<< labels >>
+rlabel metal1 27 1 27 1 1 d
+rlabel metal3 0 23 0 23 1 clk
+rlabel metal1 288 -2 288 -2 1 q
+rlabel metal1 -5 34 -5 34 6 vdd
+rlabel metal1 -5 -23 -5 -23 8 gnd
+<< end >>

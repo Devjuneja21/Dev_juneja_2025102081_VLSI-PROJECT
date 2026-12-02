@@ -1,0 +1,15 @@
+circuit
+.subckt nand2 a b y vdd gnd
+mp1 y a vdd vdd pfet w=20 l=2
+mp2 y b vdd vdd pfet w=20 l=2
+mn1 y a x gnd nfet w=20 l=2
+mn2 x b gnd gnd nfet w=20 l=2
+.ends
+.subckt inv a y vdd gnd
+mp y a vdd vdd pfet w=20 l=2
+mn y a gnd gnd nfet w=10 l=2
+.ends
+xsb simd simdb vdd gnd inv
+xn c4 simdb ng vdd gnd nand2
+xi ng cg vdd gnd inv
+.end

@@ -1,0 +1,40 @@
+circuit
+
+.option scale=0.09u
+
+M1000 n/a_6_n17# n/i0 gnd Gnd nfet w=20 l=2
++  ad=160 pd=56 as=200 ps=110
+M1001 vdd c4 i/in vdd pfet w=20 l=2
++  ad=400 pd=200 as=160 ps=56
+M1002 i/in c4 n/a_6_n17# Gnd nfet w=20 l=2
++  ad=100 pd=50 as=0 ps=0
+M1003 i/in n/i0 vdd vdd pfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1004 n/i0 simd gnd Gnd nfet w=10 l=2
++  ad=50 pd=30 as=0 ps=0
+M1005 n/i0 simd vdd vdd pfet w=20 l=2
++  ad=100 pd=50 as=0 ps=0
+M1006 cg i/in gnd Gnd nfet w=10 l=2
++  ad=50 pd=30 as=0 ps=0
+M1007 cg i/in vdd vdd pfet w=20 l=2
++  ad=100 pd=50 as=0 ps=0
+C0 n/i0 gnd 0.22fF
+C1 i/in c4 0.23fF
+C2 cg gnd 0.16fF
+C3 c4 n/i0 0.49fF
+C4 simd gnd 0.05fF
+C5 c4 vdd 0.61fF
+C6 i/in cg 0.05fF
+C7 i/in vdd 1.15fF
+C8 vdd n/i0 1.13fF
+C9 n/i0 simd 0.05fF
+C10 vdd cg 0.82fF
+C11 i/in gnd 0.12fF
+C12 vdd simd 0.52fF
+C13 gnd Gnd 0.77fF
+C14 cg Gnd 0.50fF
+C15 i/in Gnd 1.00fF
+C16 vdd Gnd 3.37fF
+C17 simd Gnd 0.83fF
+C18 c4 Gnd 0.78fF
+C19 n/i0 Gnd 1.45fF

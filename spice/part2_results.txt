@@ -1,0 +1,8 @@
+baseline    target=s7: cin^->s7v  769.1 ps | cinv->s7^  743.2 ps | tpd,max= 769.1 ps | Pavg= 2533.7 uW
+simd_mode0  target=s7: cin^->s7v  862.5 ps | cinv->s7^  869.9 ps | tpd,max= 869.9 ps | Pavg= 2589.7 uW
+simd_mode1  target=s3: cin^->s3v  522.9 ps | cinv->s3^  490.7 ps | tpd,max= 522.9 ps | Pavg= 1224.4 uW
+Delay penalty  = 100.8 ps = 13.1 %
+Power penalty (mode0 vs base) = 2.2 %   (mode1 vs base = -51.7 %)
+EDP baseline    = 1.499e-21 J*s
+EDP simd_mode0  = 1.960e-21 J*s
+EDP simd_mode1  = 3.348e-22 J*s

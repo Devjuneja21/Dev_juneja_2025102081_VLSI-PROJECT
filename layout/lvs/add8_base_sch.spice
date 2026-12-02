@@ -1,0 +1,73 @@
+circuit
+.subckt cla4 a0 a1 a2 a3 b0 b1 b2 b3 cin s0 s1 s2 s3 cout vdd gnd
+xp0 a0 b0 p0 vdd gnd xor2
+xp1 a1 b1 p1 vdd gnd xor2
+xp2 a2 b2 p2 vdd gnd xor2
+xp3 a3 b3 p3 vdd gnd xor2
+xg0 a0 b0 ng0 vdd gnd nand2
+xg1 a1 b1 ng1 vdd gnd nand2
+xg2 a2 b2 ng2 vdd gnd nand2
+xg3 a3 b3 ng3 vdd gnd nand2
+xgi0 ng0 g0 vdd gnd inv
+xgi1 ng1 g1 vdd gnd inv
+xgi2 ng2 g2 vdd gnd inv
+xt10 p0 cin t10 vdd gnd nand2
+xc1 ng0 t10 c1 vdd gnd nand2
+xt20 p1 g0 t20 vdd gnd nand2
+xt21 p1 p0 cin t21 vdd gnd nand3
+xc2 ng1 t20 t21 c2 vdd gnd nand3
+xt30 p2 g1 t30 vdd gnd nand2
+xt31 p2 p1 g0 t31 vdd gnd nand3
+xt32 p2 p1 p0 cin t32 vdd gnd nand4
+xc3 ng2 t30 t31 t32 c3 vdd gnd nand4
+xt40 p3 g2 t40 vdd gnd nand2
+xt41 p3 p2 g1 t41 vdd gnd nand3
+xt42 p3 p2 p1 g0 t42 vdd gnd nand4
+xGs ng3 t40 t41 t42 gs vdd gnd nand4
+xGsb gs gsb vdd gnd inv
+xPn p3 p2 p1 p0 pn vdd gnd nand4
+xPi pn ps vdd gnd inv
+xt43 ps cin t43 vdd gnd nand2
+xc4 gsb t43 cout vdd gnd nand2
+xs0 p0 cin s0 vdd gnd xor2
+xs1 p1 c1 s1 vdd gnd xor2
+xs2 p2 c2 s2 vdd gnd xor2
+xs3 p3 c3 s3 vdd gnd xor2
+.ends
+.subckt nand4 a b c d y vdd gnd
+mp1 y a vdd vdd pfet w=20 l=2
+mp2 y b vdd vdd pfet w=20 l=2
+mp3 y c vdd vdd pfet w=20 l=2
+mp4 y d vdd vdd pfet w=20 l=2
+mn1 y a x1 gnd nfet w=40 l=2
+mn2 x1 b x2 gnd nfet w=40 l=2
+mn3 x2 c x3 gnd nfet w=40 l=2
+mn4 x3 d gnd gnd nfet w=40 l=2
+.ends
+.subckt nand3 a b c y vdd gnd
+mp1 y a vdd vdd pfet w=20 l=2
+mp2 y b vdd vdd pfet w=20 l=2
+mp3 y c vdd vdd pfet w=20 l=2
+mn1 y a x1 gnd nfet w=30 l=2
+mn2 x1 b x2 gnd nfet w=30 l=2
+mn3 x2 c gnd gnd nfet w=30 l=2
+.ends
+.subckt inv a y vdd gnd
+mp y a vdd vdd pfet w=20 l=2
+mn y a gnd gnd nfet w=10 l=2
+.ends
+.subckt nand2 a b y vdd gnd
+mp1 y a vdd vdd pfet w=20 l=2
+mp2 y b vdd vdd pfet w=20 l=2
+mn1 y a x gnd nfet w=20 l=2
+mn2 x b gnd gnd nfet w=20 l=2
+.ends
+.subckt xor2 a b y vdd gnd
+xn1 a b n1 vdd gnd nand2
+xn2 a n1 n2 vdd gnd nand2
+xn3 b n1 n3 vdd gnd nand2
+xn4 n2 n3 y vdd gnd nand2
+.ends
+xlo a0 a1 a2 a3 b0 b1 b2 b3 cin s0 s1 s2 s3 c4 vdd gnd cla4
+xhi a4 a5 a6 a7 b4 b5 b6 b7 c4 s4 s5 s6 s7 cout vdd gnd cla4
+.end

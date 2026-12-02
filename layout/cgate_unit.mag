@@ -1,0 +1,57 @@
+magic
+tech scmos
+timestamp 1612113721
+use inv_unit sb
+timestamp 1612113721
+transform 1 0 10 0 1 0
+box -10 -25 24 36
+use nand2_unit n
+timestamp 1612113721
+transform 1 0 52 0 1 0
+box -12 -25 34 55
+use inv_unit i
+timestamp 1612113721
+transform 1 0 102 0 1 0
+box -10 -25 24 36
+<< metal1 >>
+rect 0 -25 126 -21
+rect 0 51 126 55
+rect 2 36 6 51
+rect 94 36 98 51
+<< metal2 >>
+rect 1 -5 4 68
+rect 26 -4 29 68
+rect 50 13 53 77
+rect 41 5 44 68
+rect 61 20 64 68
+rect 93 -5 96 68
+rect 118 -4 121 68
+<< metal3 >>
+rect 0 64 5 67
+rect 25 64 45 67
+rect 49 73 54 76
+rect 60 64 97 67
+rect 117 64 122 67
+<< m2contact >>
+rect 0 -5 5 0
+rect 25 -4 30 1
+rect 49 13 54 18
+rect 40 5 45 10
+rect 60 20 65 25
+rect 92 -5 97 0
+rect 117 -4 122 1
+<< m3contact >>
+rect 0 63 5 68
+rect 25 63 30 68
+rect 49 72 54 77
+rect 40 63 45 68
+rect 60 63 65 68
+rect 92 63 97 68
+rect 117 63 122 68
+<< labels >>
+rlabel metal3 2 65 2 65 1 simd
+rlabel metal3 51 74 51 74 1 c4
+rlabel metal3 119 65 119 65 1 cg
+rlabel metal1 2 53 2 53 1 vdd
+rlabel metal1 2 -23 2 -23 1 gnd
+<< end >>

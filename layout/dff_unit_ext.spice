@@ -1,0 +1,98 @@
+circuit
+
+.option scale=0.09u
+
+M1000 TG4/cn clk gnd Gnd nfet w=10 l=2
++  ad=50 pd=30 as=300 ps=180
+M1001 TG4/cn clk vdd vdd pfet w=20 l=2
++  ad=100 pd=50 as=600 ps=300
+M1002 TG3/a TG2/y gnd Gnd nfet w=10 l=2
++  ad=100 pd=60 as=0 ps=0
+M1003 TG3/a TG2/y vdd vdd pfet w=20 l=2
++  ad=200 pd=100 as=0 ps=0
+M1004 INV4/in TG4/y gnd Gnd nfet w=10 l=2
++  ad=50 pd=30 as=0 ps=0
+M1005 INV4/in TG4/y vdd vdd pfet w=20 l=2
++  ad=100 pd=50 as=0 ps=0
+M1006 TG2/a TG3/a gnd Gnd nfet w=10 l=2
++  ad=100 pd=60 as=0 ps=0
+M1007 TG2/a TG3/a vdd vdd pfet w=20 l=2
++  ad=200 pd=100 as=0 ps=0
+M1008 TG4/a INV4/in gnd Gnd nfet w=10 l=2
++  ad=100 pd=60 as=0 ps=0
+M1009 TG4/a INV4/in vdd vdd pfet w=20 l=2
++  ad=200 pd=100 as=0 ps=0
+M1010 q TG4/a gnd Gnd nfet w=10 l=2
++  ad=50 pd=30 as=0 ps=0
+M1011 q TG4/a vdd vdd pfet w=20 l=2
++  ad=100 pd=50 as=0 ps=0
+M1012 TG2/y TG4/cn d Gnd nfet w=10 l=2
++  ad=100 pd=60 as=50 ps=30
+M1013 TG2/y clk d vdd pfet w=20 l=2
++  ad=200 pd=100 as=100 ps=50
+M1014 TG2/y clk TG2/a Gnd nfet w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1015 TG2/y TG4/cn TG2/a vdd pfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1016 TG4/y clk TG3/a Gnd nfet w=10 l=2
++  ad=100 pd=60 as=0 ps=0
+M1017 TG4/y TG4/cn TG3/a vdd pfet w=20 l=2
++  ad=200 pd=100 as=0 ps=0
+M1018 TG4/y TG4/cn TG4/a Gnd nfet w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1019 TG4/y clk TG4/a vdd pfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+C0 TG3/a TG4/cn 0.84fF
+C1 TG2/a vdd 0.46fF
+C2 TG3/a clk 0.33fF
+C3 TG3/a TG4/y 0.48fF
+C4 TG2/y gnd 0.14fF
+C5 d TG2/y 0.46fF
+C6 TG2/y TG2/a 0.55fF
+C7 TG2/y vdd 1.16fF
+C8 gnd TG4/cn 0.54fF
+C9 gnd INV4/in 0.22fF
+C10 d TG4/cn 0.17fF
+C11 gnd clk 0.05fF
+C12 d clk 0.05fF
+C13 TG4/y gnd 0.14fF
+C14 TG4/a TG4/cn 0.31fF
+C15 TG4/a INV4/in 0.05fF
+C16 TG4/a clk 0.10fF
+C17 TG3/a gnd 0.41fF
+C18 TG4/y TG4/a 0.68fF
+C19 TG2/a clk 0.30fF
+C20 TG4/cn vdd 0.94fF
+C21 TG3/a TG2/a 0.09fF
+C22 vdd INV4/in 0.39fF
+C23 vdd clk 1.21fF
+C24 TG4/y vdd 1.16fF
+C25 TG3/a vdd 0.47fF
+C26 TG2/y TG4/cn 0.25fF
+C27 TG2/y clk 0.47fF
+C28 q gnd 0.16fF
+C29 TG3/a TG2/y 0.19fF
+C30 TG4/a q 0.05fF
+C31 d gnd 0.05fF
+C32 TG4/a gnd 0.26fF
+C33 gnd TG2/a 0.21fF
+C34 q vdd 0.31fF
+C35 TG4/cn INV4/in 0.04fF
+C36 TG4/cn clk 0.20fF
+C37 d vdd 0.10fF
+C38 INV4/in clk 0.05fF
+C39 TG4/y TG4/cn 0.35fF
+C40 TG4/y INV4/in 0.13fF
+C41 TG4/y clk 0.29fF
+C42 TG4/a vdd 0.53fF
+C43 TG4/y Gnd 0.25fF
+C44 TG2/y Gnd 0.25fF
+C45 vdd Gnd 14.28fF
+C46 d Gnd 0.04fF
+C47 TG4/a Gnd 0.88fF
+C48 INV4/in Gnd 0.21fF
+C49 TG2/a Gnd 0.10fF
+C50 TG3/a Gnd 0.72fF
+C51 gnd Gnd 1.58fF
+C52 TG4/cn Gnd 0.68fF
+C53 clk Gnd 0.73fF

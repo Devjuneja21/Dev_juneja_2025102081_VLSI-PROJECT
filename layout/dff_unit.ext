@@ -1,0 +1,173 @@
+timestamp 1612113721
+version 8.3
+tech scmos
+style TSMC0.18um(tsmc18)from:t11b
+scale 1000 1 9
+resistclasses 6700 7500 929000 929000 1 7700 7700 80 80 80 70 70 40
+use inv_unit INVcb 1 0 0 0 1 0
+use tg_unit TG1 1 0 26 0 1 0
+use inv_unit INV1 1 0 52 0 1 0
+use inv_unit INV2 1 0 82 0 1 0
+use tg_unit TG2 1 0 116 0 1 0
+use tg_unit TG3 1 0 152 0 1 0
+use inv_unit INV3 1 0 178 0 1 0
+use inv_unit INV4 1 0 208 0 1 0
+use tg_unit TG4 1 0 242 0 1 0
+use inv_unit INV5 1 0 272 0 1 0
+node "gnd" 6 1001.37 -8 -25 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1216 616 0 0 0 0 0 0 0 0 0 0
+node "q" 0 21.0864 286 -4 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 16 16 0 0 0 0 0 0 0 0 0 0
+node "m1_241_n7#" 2 713.03 241 -7 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 50 40 182 122 0 0 0 0 0 0 0 0
+node "m1_163_n4#" 0 24.354 163 -4 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 20 18 0 0 0 0 0 0 0 0 0 0
+node "m1_73_n5#" 3 1334.43 73 -5 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 50 40 353 236 0 0 0 0 0 0 0 0
+node "m1_37_n4#" 0 24.354 37 -4 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 20 18 0 0 0 0 0 0 0 0 0 0
+node "d" 0 10.5432 25 -1 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 16 16 0 0 0 0 0 0 0 0 0 0
+node "m1_219_3#" 1 -7.10543e-15 219 3 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 66 50 0 0 0 0 0 0 0 0 0 0
+node "m1_159_3#" 4 5.04485e-13 159 3 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 50 40 377 252 0 0 0 0 0 0 0 0
+node "m1_10_n4#" 10 412.679 10 -4 m123c 0 0 0 0 0 0 0 0 0 0 0 0 0 0 100 80 100 80 952 630 0 0 0 0 0 0
+node "m1_93_3#" 1 -7.10543e-15 93 3 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 66 50 0 0 0 0 0 0 0 0 0 0
+node "clk" 13 428.764 -10 -5 m123c 0 0 0 0 0 0 0 0 0 0 0 0 0 0 125 100 125 100 1232 814 0 0 0 0 0 0
+node "m1_33_3#" 4 5.04485e-13 33 3 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 50 40 377 252 0 0 0 0 0 0 0 0
+node "vdd" 6 312.624 -8 32 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1216 616 0 0 0 0 0 0 0 0 0 0
+node "w_n8_1#" 8069 10686.8 -8 1 nw 0 0 0 0 10640 678 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+cap "m1_73_n5#" "clk" 42.1515
+cap "m1_10_n4#" "m1_159_3#" 34.3215
+cap "m1_10_n4#" "m1_33_3#" 21.2715
+cap "m1_73_n5#" "m1_163_n4#" 11.7823
+cap "m1_10_n4#" "clk" 57.4671
+cap "m1_10_n4#" "w_n8_1#" 312.894
+cap "m1_10_n4#" "m1_73_n5#" 786.11
+cap "m1_10_n4#" "m1_241_n7#" 21.2715
+cap "w_n8_1#" "d" 10.5432
+cap "clk" "m1_159_3#" 21.2715
+cap "clk" "m1_33_3#" 143.542
+cap "m1_93_3#" "clk" 39.9006
+cap "w_n8_1#" "m1_159_3#" 1421.64
+cap "w_n8_1#" "m1_33_3#" 1421.64
+cap "m1_93_3#" "w_n8_1#" 70.9494
+cap "m1_33_3#" "m1_37_n4#" 13.746
+cap "m1_219_3#" "w_n8_1#" 70.9494
+cap "w_n8_1#" "vdd" 688.742
+cap "m1_159_3#" "m1_163_n4#" 13.746
+cap "w_n8_1#" "clk" 495.846
+subcap "gnd" -583.38
+subcap "m1_73_n5#" -858.558
+subcap "m1_10_n4#" -131.528
+subcap "clk" -179.49
+subcap "w_n8_1#" -7157.21
+cap "TG1/y" "INVcb/in" 166.982
+cap "INVcb/gnd" "TG1/y" 7.10543e-15
+cap "TG1/y" "INV1/out" 79.8584
+cap "INVcb/gnd" "INVcb/out" 169.67
+cap "INVcb/out" "INVcb/in" 47.4978
+cap "TG1/y" "INVcb/vdd" -228.319
+cap "INVcb/out" "INV1/out" 41.2982
+cap "INVcb/out" "INVcb/vdd" -6.453
+cap "INVcb/in" "INV1/out" 50.2438
+cap "INVcb/in" "INVcb/vdd" 186.828
+cap "INVcb/gnd" "INV1/out" 74.6864
+cap "TG1/a" "INVcb/out" 56.7234
+cap "TG1/y" "INV2/out" 12.1931
+cap "INVcb/out" "INV2/out" -2.7906
+cap "INVcb/gnd" "TG1/a" 13.746
+cap "TG1/a" "INVcb/in" 47.4978
+cap "TG1/a" "INVcb/vdd" 3.2028
+cap "INVcb/in" "INV2/out" -2.1228
+cap "INV1/out" "INV2/out" 0.8297
+cap "INVcb/vdd" "INV2/out" -3.006
+cap "INVcb/out" "TG1/y" 42.9742
+cap "TG3/y" "INV2/gnd" 7.10543e-15
+cap "TG2/cn" "TG2/cp" 9.308
+cap "INV3/out" "TG2/cp" 40.2282
+cap "INV2/vdd" "TG2/y" -265.285
+cap "INV2/vdd" "INV2/out" -14.028
+cap "TG2/cn" "TG2/y" 47.4978
+cap "INV2/gnd" "TG2/cp" 67.0554
+cap "INV2/out" "TG2/cn" 148.356
+cap "TG3/y" "TG3/a" 5.40021
+cap "TG2/cp" "TG3/a" 13.5144
+cap "INV2/vdd" "TG2/cn" 52.8184
+cap "TG2/y" "TG3/a" 52.1288
+cap "INV3/out" "TG2/cn" 47.4978
+cap "INV2/out" "TG3/a" 34.5239
+cap "TG3/y" "TG2/cp" 206.433
+cap "INV2/vdd" "TG3/a" -7.10543e-15
+cap "TG2/cn" "TG3/a" 132.725
+cap "TG2/y" "TG2/cp" 80.5806
+cap "INV2/out" "TG2/cp" -0.9492
+cap "INV2/gnd" "TG3/a" 74.1564
+cap "INV2/out" "TG2/y" 69.6437
+cap "INV2/vdd" "TG3/y" -205.575
+cap "TG3/y" "TG2/cn" 50.2438
+cap "INV3/out" "TG3/y" 75.3704
+cap "INV2/vdd" "TG2/cp" -20.568
+subcap "m1_241_n7#" -72.5253
+cap "TG4/cn" "INV4/out" 179.065
+cap "INV3/out" "TG4/y" 4.488
+cap "INV4/out" "INV3/gnd" -2.84217e-14
+cap "INV3/vdd" "TG4/cp" 64.769
+cap "INV3/out" "TG4/cp" 2.746
+cap "INV4/out" "TG4/y" 220.052
+cap "INV3/vdd" "INV3/out" -1.42109e-14
+cap "INV4/out" "TG4/cp" 100.887
+cap "TG4/cn" "INV3/out" 2.746
+cap "TG4/y" "TG4/cp" 107.849
+cap "TG4/cn" "INV3/gnd" 140.603
+cap "INV3/gnd" "INV3/out" 7.10543e-15
+cap "INV3/vdd" "INV4/out" -12.024
+cap "INV3/vdd" "TG4/y" -288.03
+subcap "q" -101.206
+merge "TG4/cp" "TG3/cn" -107.659 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -20 -50 0 0 0 0 0 0 0 0 0 0
+merge "TG3/cn" "TG2/cn"
+merge "TG2/cn" "TG1/cp"
+merge "TG1/cp" "INVcb/in"
+merge "INVcb/in" "clk"
+merge "INV5/gnd" "TG4/gnd" -1125.79 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -1280 -720 0 0 0 0 0 0 0 0 0 0
+merge "TG4/gnd" "INV4/gnd"
+merge "INV4/gnd" "INV3/gnd"
+merge "INV3/gnd" "TG3/gnd"
+merge "TG3/gnd" "TG2/gnd"
+merge "TG2/gnd" "INV2/gnd"
+merge "INV2/gnd" "INV1/gnd"
+merge "INV1/gnd" "TG1/gnd"
+merge "TG1/gnd" "INVcb/gnd"
+merge "INVcb/gnd" "gnd"
+merge "TG4/cn" "TG3/cp" -185.049 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -29 -56 0 0 0 0 0 0 0 0 0 0
+merge "TG3/cp" "TG2/cp"
+merge "TG2/cp" "TG1/cn"
+merge "TG1/cn" "INVcb/out"
+merge "INVcb/out" "m1_10_n4#"
+merge "TG1/a" "d" -10.5432 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -16 -16 0 0 0 0 0 0 0 0 0 0
+merge "TG4/y" "INV3/in" -16.032 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -40 -52 0 0 0 0 0 0 0 0 0 0
+merge "INV3/in" "TG3/y"
+merge "TG3/y" "m1_159_3#"
+merge "m1_159_3#" "m1_163_n4#"
+merge "TG2/a" "INV2/out" 7.8531 0 0 0 0 0 0 0 0 0 0 0 0 0 0 9 -12 0 0 0 0 0 0 0 0 0 0
+merge "INV2/out" "m1_93_3#"
+merge "INV5/vdd" "TG4/vdd" -11677.1 0 0 0 0 -11200 -1340 0 0 0 0 0 0 0 0 -1280 -720 0 0 0 0 0 0 0 0 0 0
+merge "TG4/vdd" "TG4/w_n10_1#"
+merge "TG4/w_n10_1#" "INV4/vdd"
+merge "INV4/vdd" "INV3/vdd"
+merge "INV3/vdd" "TG3/vdd"
+merge "TG3/vdd" "TG3/w_n10_1#"
+merge "TG3/w_n10_1#" "TG2/vdd"
+merge "TG2/vdd" "TG2/w_n10_1#"
+merge "TG2/w_n10_1#" "INV2/vdd"
+merge "INV2/vdd" "INV1/vdd"
+merge "INV1/vdd" "TG1/vdd"
+merge "TG1/vdd" "TG1/w_n10_1#"
+merge "TG1/w_n10_1#" "INVcb/vdd"
+merge "INVcb/vdd" "w_n8_1#"
+merge "w_n8_1#" "vdd"
+merge "INV5/out" "q" -25.0944 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -16 -20 0 0 0 0 0 0 0 0 0 0
+merge "TG2/y" "INV1/in" 77.928 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -40 -52 0 0 0 0 0 0 0 0 0 0
+merge "INV1/in" "TG1/y"
+merge "TG1/y" "m1_33_3#"
+merge "m1_33_3#" "m1_37_n4#"
+merge "INV4/in" "INV3/out" 2.0928 0 0 0 0 0 0 0 0 0 0 0 0 0 0 32 -8 0 0 0 0 0 0 0 0 0 0
+merge "TG3/a" "INV2/in" -397.391 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -40 -44 0 0 0 0 0 0 0 0 0 0
+merge "INV2/in" "INV1/out"
+merge "INV1/out" "m1_73_n5#"
+merge "INV5/in" "TG4/a" -326.666 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -35 -46 0 0 0 0 0 0 0 0 0 0
+merge "TG4/a" "m1_241_n7#"
+merge "m1_241_n7#" "INV4/out"
+merge "INV4/out" "m1_219_3#"
